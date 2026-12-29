@@ -1,1 +1,1 @@
-1.0=acik
+1.0=kapali
