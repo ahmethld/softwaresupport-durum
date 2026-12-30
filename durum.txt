@@ -1,1 +1,3 @@
-1.0=acik
+1.0=kapali
+1.1=acik
+indir=https://drive.google.com/drive/folders/1826vbD4KFCgRDTzz_T3eYguw3BaHNtQO
